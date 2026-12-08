@@ -15,7 +15,7 @@
 ```yaml
 Degree: B.Tech AI & Data Science @ SIET Coimbatore (CGPA 8.5)
 Role: Google Student Ambassador '26
-Focus: Autonomous Multi-Agent AI Systems, AutoML & Full-Stack ML
+Focus: AI & ML , AI full stack applications and AI integration
 Location: Coimbatore, India
 ```
 
