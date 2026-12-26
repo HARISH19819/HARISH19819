@@ -15,7 +15,7 @@
   <a href="https://linkedin.com/in/harishr198"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.kaggle.com/harishdatabase"><img src="https://img.shields.io/badge/Kaggle-0369A1?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="Kaggle" /></a>
   <a href="https://leetcode.com/HARISH19819"><img src="https://img.shields.io/badge/LeetCode-1E293B?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" /></a>
-  <a href="mailto:h31888977@gmail.com"><img src="https://img.shields.io/badge/Gmail-B91C1C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
+  <a href="mailto:harishr198198@gmail.com"><img src="https://img.shields.io/badge/Gmail-B91C1C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
   <img src="https://komarev.com/ghpvc/?username=HARISH19819&amp;color=1E293B&amp;style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -160,7 +160,7 @@ Location: Coimbatore, India
   <a href="https://harish-r-professional-portfolio.vercel.app"><b>Portfolio</b></a> •
   <a href="https://linkedin.com/in/harishr198"><b>LinkedIn</b></a> •
   <a href="https://www.kaggle.com/harishdatabase"><b>Kaggle</b></a> •
-  <a href="mailto:h31888977@gmail.com"><b>h31888977@gmail.com</b></a> •
+  <a href="mailto:harishr198198@gmail.com"><b>harishr198198@gmail.com</b></a> •
   <a href="#readme"><b>Back to Top ↑</b></a>
 </p>
 
